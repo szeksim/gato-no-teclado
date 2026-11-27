@@ -1,0 +1,216 @@
+
+const jobSources = [
+  // =====================================
+  // GERAL — ORDEM ALFABÉTICA
+  // =====================================
+
+  {
+    name: "Built In",
+    category: "general",
+    url: "https://builtin.com/jobs",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "GeekHunter",
+    category: "general",
+    url: "https://www.geekhunter.com/pt/vagas",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Glassdoor",
+    category: "general",
+    url: "https://www.glassdoor.com.br/Job/index.htm",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Gupy",
+    category: "general",
+    url: "https://portal.gupy.io/job-search/sortBy=publishedDate",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "HiringCafe",
+    category: "general",
+    url: "https://hiringcafe.com/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "HiringTempo",
+    category: "general",
+    url: "https://www.hiringtempo.com/jobs",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Himalayas",
+    category: "general",
+    url: "https://himalayas.app/jobs",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Job na Gringa",
+    category: "general",
+    url: "https://app.jobnagringa.com.br/search",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Jobgether",
+    category: "general",
+    url: "https://jobgether.com/remote-jobs",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "RemJobs",
+    category: "general",
+    url: "https://www.remjobs.works/?workplace=remote&continent=south-america",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Remote.co",
+    category: "general",
+    url: "https://remote.co/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Remote OK",
+    category: "general",
+    url: "https://remoteok.com/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Remote Talent LATAM",
+    category: "general",
+    url: "https://apply.workable.com/remote-talent-latam/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Remotamente Scaled",
+    category: "general",
+    url: "https://remotelyscaled.com/jobs/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Remotar",
+    category: "general",
+    url: "https://remotar.com.br/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Remotive",
+    category: "general",
+    url: "https://remotive.com/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Sólides",
+    category: "general",
+    url: "https://vagas.solides.com.br/vagas/todas/remoto",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "SmartRecruiters",
+    category: "general",
+    url: "https://jobs.smartrecruiters.com/?keyword=brazil&locationType=REMOTE",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Startup Jobs",
+    category: "general",
+    url: "https://startup.jobs/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Tidal",
+    category: "general",
+    url: "https://www.careers-page.com/hiretidal#openings",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "UpVagas",
+    category: "general",
+    url: "https://upvagas.com.br/en/worldwide-remote",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Upwork",
+    category: "general",
+    url: "https://www.upwork.com/nx/s/find-work/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "We Work Remotely",
+    category: "general",
+    url: "https://weworkremotely.com/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Wellfound",
+    category: "general",
+    url: "https://wellfound.com/jobs",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Working Nomads",
+    category: "general",
+    url: "https://www.workingnomads.com/jobs",
+    filterStatus: "A verificar"
+  },
+
+  // =====================================
+  // IMPACTO SOCIAL — ORDEM ALFABÉTICA
+  // =====================================
+
+  {
+    name: "80,000 Hours",
+    category: "impact",
+    url: "https://jobs.80000hours.org/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Greenpeace",
+    category: "impact",
+    url: "https://workfor.international.greenpeace.org/?_gl=1%2A5q9l3x%2A_up%2AMQ..%2A_ga%2ANzM1MzE1NTM4LjE3OTU4MTQ4NDQ.%2A_ga_94MRTN8HG4%2AczE3OTU4MTQ4NDQkbzEkZzAkdDE3OTU4MTQ4NTMkajUxJGwwJGgxMDg3MTAwODM2",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Idealist",
+    category: "impact",
+    url: "https://www.idealist.org/en/jobs",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Impactpool",
+    category: "impact",
+    url: "https://www.impactpool.org/search",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Mercy For Animals",
+    category: "impact",
+    url: "https://global.mercyforanimals.org/about/careers/",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "ONU Brasil",
+    category: "impact",
+    url: "https://brasil.un.org/pt-br/jobs",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "Plan International",
+    category: "impact",
+    url: "https://jobs.plan-international.org/search/?createNewAlert=false&q=&optionsFacetsDD_title=&optionsFacetsDD_facility=",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "UNICEF",
+    category: "impact",
+    url: "https://jobs.unicef.org/jobs/search",
+    filterStatus: "A verificar"
+  },
+  {
+    name: "World Wildlife Fund (WWF)",
+    category: "impact",
+    url: "https://careers.smartrecruiters.com/WorldWildlifeFundInc1/wwfus",
+    filterStatus: "A verificar"
+  }
+];
