@@ -41,14 +41,24 @@
 
       <h2>Encontre oportunidades</h2>
 
-      <div id="general-jobs">
+      <div id="general-jobs" class="carousel-section">
         <h3>Geral</h3>
-        <div class="jobs-grid" id="general-cards"></div>
+        <div class="carousel-wrapper">
+          <button class="carousel-button" id="general-prev" aria-label="Plataformas anteriores">‹</button>
+          <div class="jobs-grid" id="general-cards"></div>
+          <button class="carousel-button" id="general-next" aria-label="Próximas plataformas">›</button>
+        </div>
+        <p class="carousel-counter" id="general-counter"></p>
       </div>
 
-      <div id="social-impact">
+      <div id="social-impact" class="carousel-section">
         <h3>Impacto Social</h3>
-        <div class="jobs-grid" id="impact-cards"></div>
+        <div class="carousel-wrapper">
+          <button class="carousel-button" id="impact-prev" aria-label="Plataformas anteriores">‹</button>
+          <div class="jobs-grid" id="impact-cards"></div>
+          <button class="carousel-button" id="impact-next" aria-label="Próximas plataformas">›</button>
+        </div>
+        <p class="carousel-counter" id="impact-counter"></p>
       </div>
 
     </section>
