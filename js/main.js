@@ -1,23 +1,7 @@
 
-// =====================================
-// GATO NO TECLADO
-// Main application
-// =====================================
-
 document.addEventListener("DOMContentLoaded", () => {
+  const ITEMS_PER_PAGE = 6;
 
-  // Containers das categorias
-  const generalContainer = document.getElementById("general-cards");
-  const impactContainer = document.getElementById("impact-cards");
-
-  // Mensagem para categorias vazias
-  function showEmptyMessage(container) {
-    const message = document.createElement("p");
-    message.textContent = "Nenhuma fonte cadastrada nesta categoria.";
-    container.appendChild(message);
-  }
-
-  // Criação individual dos cards
   function createJobCard(source) {
     const card = document.createElement("article");
     card.className = "job-card";
@@ -52,32 +36,70 @@ document.addEventListener("DOMContentLoaded", () => {
     return card;
   }
 
-  // Renderização das categorias
-  function renderCategory(sources, container) {
+  function setupCarousel(sources, prefix) {
+    const container = document.getElementById(`${prefix}-cards`);
+    const previousButton = document.getElementById(`${prefix}-prev`);
+    const nextButton = document.getElementById(`${prefix}-next`);
+    const counter = document.getElementById(`${prefix}-counter`);
 
-    if (!container) {
-      console.error("Container da categoria não encontrado.");
+    if (!container || !previousButton || !nextButton || !counter) {
+      console.error(`Elementos do carrossel ${prefix} não encontrados.`);
       return;
     }
 
-    if (sources.length === 0) {
-      showEmptyMessage(container);
-      return;
+    let currentPage = 0;
+
+    const totalPages = Math.ceil(sources.length / ITEMS_PER_PAGE);
+
+    function renderPage() {
+      container.innerHTML = "";
+
+      const start = currentPage * ITEMS_PER_PAGE;
+      const visibleSources = sources.slice(
+        start,
+        start + ITEMS_PER_PAGE
+      );
+
+      visibleSources.forEach(source => {
+        container.appendChild(createJobCard(source));
+      });
+
+      previousButton.disabled = currentPage === 0;
+      nextButton.disabled = currentPage >= totalPages - 1;
+
+      if (sources.length === 0) {
+        counter.textContent = "Nenhuma plataforma cadastrada.";
+      } else {
+        const firstItem = start + 1;
+        const lastItem = Math.min(start + ITEMS_PER_PAGE, sources.length);
+
+        counter.textContent =
+          `Mostrando ${firstItem}–${lastItem} de ${sources.length} plataformas`;
+      }
     }
 
-    sources.forEach(source => {
-      const card = createJobCard(source);
-      container.appendChild(card);
+    previousButton.addEventListener("click", () => {
+      if (currentPage > 0) {
+        currentPage--;
+        renderPage();
+      }
     });
+
+    nextButton.addEventListener("click", () => {
+      if (currentPage < totalPages - 1) {
+        currentPage++;
+        renderPage();
+      }
+    });
+
+    renderPage();
   }
 
-  // Verificação dos dados
   if (typeof jobSources === "undefined") {
     console.error("Os dados das plataformas não foram encontrados.");
     return;
   }
 
-  // Separação automática
   const generalSources = jobSources.filter(
     source => source.category === "general"
   );
@@ -86,13 +108,10 @@ document.addEventListener("DOMContentLoaded", () => {
     source => source.category === "impact"
   );
 
-  // Exibição dos cards
-  renderCategory(generalSources, generalContainer);
-  renderCategory(impactSources, impactContainer);
+  setupCarousel(generalSources, "general");
+  setupCarousel(impactSources, "impact");
 
-  // Informação no console para testes
   console.log("Gato no Teclado iniciado!");
   console.log("Fontes gerais:", generalSources.length);
   console.log("Fontes de impacto social:", impactSources.length);
-
 });
