@@ -83,7 +83,7 @@ const jobSources = [
     filterStatus: "A verificar"
   },
   {
-    name: "Remotamente Scaled",
+    name: "Remotely Scaled",
     category: "general",
     url: "https://remotelyscaled.com/jobs/",
     filterStatus: "A verificar"
