@@ -281,3 +281,68 @@ footer {
     gap: 14px;
   }
 }
+
+/* Carrossel de plataformas */
+
+.carousel-wrapper {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+}
+
+.carousel-wrapper .jobs-grid {
+  min-width: 0;
+}
+
+.carousel-button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--blue-light);
+  border-radius: 50%;
+  background: white;
+  color: var(--blue-deep);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.carousel-button:hover:not(:disabled) {
+  background: var(--blue-light);
+  transform: scale(1.05);
+}
+
+.carousel-button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.carousel-counter {
+  margin-top: 16px;
+  color: var(--blue-deep);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .carousel-wrapper {
+    gap: 8px;
+  }
+
+  .carousel-button {
+    width: 34px;
+    height: 34px;
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .carousel-wrapper .carousel-button {
+    display: none;
+  }
+}
