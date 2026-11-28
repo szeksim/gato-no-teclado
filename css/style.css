@@ -405,11 +405,12 @@ footer {
   color: var(--blue-deep);
 }
 
-.job-observation {
-  font-size: 0.85rem;
-  line-height: 1.5;
-  color: var(--caramel);
-  margin: 0 0 14px;
+.job-card .job-observation {
+  margin-top: auto;
+}
+
+.job-card .job-link {
+  margin-top: 0;
 }
 
 .job-link {
