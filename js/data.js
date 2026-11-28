@@ -213,7 +213,7 @@ const jobSources = [
     filterBR: true,
     filterLATAM: true,
     observation: "Algumas vagas têm restrições geográficas. Confira os países aceitos em cada anúncio."
-  }
+  },
 
   // =====================================
   // IMPACTO SOCIAL — ORDEM ALFABÉTICA
