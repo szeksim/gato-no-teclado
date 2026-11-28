@@ -104,41 +104,56 @@ const jobSources = [
     filterBR: true,
     filterLATAM: true
   },
+  
   {
     name: "Remote Talent LATAM",
     category: "general",
     url: "https://apply.workable.com/remote-talent-latam/",
-    filterStatus: "A verificar"
+    description: "Empresa de recrutamento que conecta profissionais da América Latina a oportunidades remotas em empresas internacionais.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Remotely Scaled",
     category: "general",
     url: "https://remotelyscaled.com/jobs/",
-    filterStatus: "A verificar"
+    description: "Agregador de vagas remotas que coleta diariamente oportunidades diretamente das páginas de carreira de empresas.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Remotar",
     category: "general",
     url: "https://remotar.com.br/",
-    filterStatus: "A verificar"
+    description: "Plataforma brasileira de curadoria de vagas 100% remotas, com oportunidades em diferentes áreas profissionais.",
+    filterBR: true,
+    filterLATAM: false
   },
   {
     name: "Remotive",
     category: "general",
     url: "https://remotive.com/",
-    filterStatus: "A verificar"
+    description: "Job board internacional especializado em trabalho remoto, com filtros por localização, categoria, idioma e modalidade de contratação.",
+    filterBR: true,
+    filterLATAM: true,
+    observation: "Paywall para acessar todos os resultados."
   },
   {
-    name: "Sólides",
+    name: "Sólides Vagas",
     category: "general",
     url: "https://vagas.solides.com.br/vagas/todas/remoto",
-    filterStatus: "A verificar"
+    description: "Portal brasileiro de vagas de emprego que reúne oportunidades publicadas por empresas que utilizam a plataforma de recrutamento Sólides.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Sem filtros de países. Vagas direcionadas ao Brasil."
   },
   {
     name: "SmartRecruiters",
     category: "general",
     url: "https://jobs.smartrecruiters.com/?keyword=brazil&locationType=REMOTE",
-    filterStatus: "A verificar"
+    description: "Plataforma de recrutamento utilizada por empresas para divulgar vagas e receber candidaturas, com busca por localização e modalidade.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Startup Jobs",
