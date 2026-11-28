@@ -337,13 +337,29 @@ footer {
   }
 }
 
+
 @media (max-width: 480px) {
   .carousel-wrapper {
-    grid-template-columns: 1fr;
+    grid-template-columns: 30px minmax(0, 1fr) 30px;
+    gap: 6px;
   }
 
   .carousel-wrapper .carousel-button {
-    display: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 36px;
+    font-size: 22px;
+  }
+
+  .carousel-wrapper .jobs-grid {
+    grid-template-columns: 1fr;
+    min-width: 0;
+  }
+
+  .carousel-counter {
+    margin-top: 12px;
   }
 }
 
