@@ -4,6 +4,16 @@ const jobSources = [
   // GERAL — ORDEM ALFABÉTICA
   // =====================================
 
+  
+  {
+    name: "99Freelas",
+    category: "general",
+    url: "https://www.99freelas.com.br/como-funciona?for=freelancer",
+    description: "Marketplace brasileiro de trabalho freelancer que conecta profissionais a clientes que publicam projetos em diferentes áreas.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Cadastro gratuito com planos opcionais."
+  },
 
   {
     name: "Built In",
@@ -54,6 +64,16 @@ const jobSources = [
     description: "Plataforma de busca de empregos com oportunidades remotas e filtros para explorar vagas internacionais.",
     filterBR: true,
     filterLATAM: true
+  },
+  
+  {
+    name: "Job Direto",
+    category: "general",
+    url: "https://jobdireto.com.br/",
+    description: "Plataforma brasileira de curadoria de vagas remotas internacionais em dólar, com oportunidades selecionadas para quem mora no Brasil.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Cadastro gratuito com planos opcionais."
   },
 
   {
