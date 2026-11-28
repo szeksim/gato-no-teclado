@@ -45,7 +45,7 @@ const jobSources = [
     description: "Mecanismo de busca de empregos que reúne oportunidades publicadas em páginas de carreira das empresas.",
     filterBR: true,
     filterLATAM: false,
-    observation: "Não tem filtro LATAM, mas tem filtro South America."
+    observation: "Sem filtro para LATAM. Com filtro para South America."
   },
   {
     name: "HiringTempo",
