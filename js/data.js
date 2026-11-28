@@ -55,41 +55,54 @@ const jobSources = [
     filterBR: true,
     filterLATAM: true
   },
+
   {
     name: "Himalayas",
     category: "general",
     url: "https://himalayas.app/jobs",
-    filterStatus: "A verificar"
+    description: "Job board internacional especializado em vagas remotas, com oportunidades em tecnologia, operações, atendimento, marketing e outras áreas.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "jobnagringa",
     category: "general",
     url: "https://app.jobnagringa.com.br/search",
-    filterStatus: "A verificar"
+    description: "Plataforma brasileira que reúne vagas remotas de empresas internacionais abertas a pessoas que moram no Brasil.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Jobgether",
     category: "general",
     url: "https://jobgether.com/remote-jobs",
-    filterStatus: "A verificar"
+    description: "Plataforma de busca e matching de vagas remotas e flexíveis, com recomendações e ferramentas de carreira baseadas em inteligência artificial.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "RemJobs",
     category: "general",
     url: "https://www.remjobs.works/?workplace=remote&continent=south-america",
-    filterStatus: "A verificar"
+    description: "Job board com oportunidades remotas de startups e empresas de diferentes países e áreas profissionais.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Remote.co",
     category: "general",
     url: "https://remote.co/",
-    filterStatus: "A verificar"
+    description: "Portal especializado em trabalho remoto, com vagas de diferentes áreas, conteúdos e orientações sobre carreira e trabalho à distância.",
+    filterBR: true,
+    filterLATAM: false
   },
   {
     name: "Remote OK",
     category: "general",
     url: "https://remoteok.com/",
-    filterStatus: "A verificar"
+    description: "Job board internacional de trabalho remoto, com oportunidades em desenvolvimento, design, vendas, atendimento e outras áreas.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Remote Talent LATAM",
