@@ -155,48 +155,65 @@ const jobSources = [
     filterBR: true,
     filterLATAM: true
   },
+
   {
     name: "Startup Jobs",
     category: "general",
     url: "https://startup.jobs/",
-    filterStatus: "A verificar"
+    description: "Job board internacional especializado em vagas de startups, com oportunidades em tecnologia, negócios, marketing e outras áreas.",
+    filterBR: true,
+    filterLATAM: false
   },
   {
     name: "Tidal",
     category: "general",
     url: "https://www.careers-page.com/hiretidal#openings",
-    filterStatus: "A verificar"
+    description: "Empresa de recrutamento que conecta profissionais da América Latina e outras regiões a empresas internacionais com equipes remotas.",
+    filterBR: false,
+    filterLATAM: true
   },
   {
     name: "UpVagas",
     category: "general",
     url: "https://upvagas.com.br/en/worldwide-remote",
-    filterStatus: "A verificar"
+    description: "Portal de empregos que reúne oportunidades nacionais e internacionais, incluindo vagas remotas com elegibilidade para Brasil, LATAM e outros países.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Upwork",
     category: "general",
     url: "https://www.upwork.com/nx/s/find-work/",
-    filterStatus: "A verificar"
+    description: "Marketplace de trabalho freelancer que conecta profissionais independentes a clientes e projetos de diferentes países e áreas.",
+    filterBR: true,
+    filterLATAM: false,
+    observation: "Marketplace para freelancers."
   },
   {
     name: "We Work Remotely",
     category: "general",
     url: "https://weworkremotely.com/",
-    filterStatus: "A verificar"
+    description: "Job board internacional especializado em trabalho remoto, com oportunidades em diversas áreas e indicação das regiões aceitas em cada vaga.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Wellfound",
     category: "general",
     url: "https://wellfound.com/jobs",
-    filterStatus: "A verificar"
+    description: "Plataforma de recrutamento voltada a startups, com oportunidades em tecnologia, produto, operações, marketing e outras áreas.",
+    filterBR: true,
+    filterLATAM: false
   },
   {
     name: "Working Nomads",
     category: "general",
     url: "https://www.workingnomads.com/jobs",
-    filterStatus: "A verificar"
-  },
+    description: "Job board internacional especializado em trabalho remoto, com oportunidades em desenvolvimento, marketing, design, atendimento, gestão e outras áreas.",
+    filterBR: true,
+    filterLATAM: true,
+    observation: "Algumas vagas têm restrições geográficas. Confira os países aceitos em cada anúncio."
+  }
 
   // =====================================
   // IMPACTO SOCIAL — ORDEM ALFABÉTICA
