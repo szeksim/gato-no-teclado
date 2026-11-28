@@ -346,3 +346,87 @@ footer {
     display: none;
   }
 }
+
+/* =====================================
+   CARDS — DESCRIÇÕES, TAGS E ALINHAMENTO
+===================================== */
+
+.job-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  box-sizing: border-box;
+}
+
+.job-card h4 {
+  margin-bottom: 12px;
+}
+
+.job-description {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.job-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.filter-tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border-radius: 20px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.filter-br {
+  background: var(--blue-light);
+  color: var(--blue-deep);
+}
+
+.filter-latam {
+  background: var(--cream);
+  color: var(--brown);
+}
+
+.filter-none {
+  background: #EAE5DF;
+  color: var(--chocolate);
+}
+
+.filter-pending {
+  background: #EAE5DF;
+  color: var(--blue-deep);
+}
+
+.job-observation {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--caramel);
+  margin: 0 0 14px;
+}
+
+.job-link {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+/* Ajustes para telas menores */
+
+@media (max-width: 700px) {
+  .job-card {
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 480px) {
+  .job-card {
+    min-height: 220px;
+  }
+}
