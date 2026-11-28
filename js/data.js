@@ -239,58 +239,84 @@ const jobSources = [
   // IMPACTO SOCIAL — ORDEM ALFABÉTICA
   // =====================================
 
-  {
+ {
     name: "80,000 Hours",
     category: "impact",
     url: "https://jobs.80000hours.org/",
-    filterStatus: "A verificar"
+    description: "Organização que ajuda profissionais a encontrar carreiras capazes de contribuir para a solução de problemas globais importantes, mantendo também um job board de oportunidades de alto impacto.",
+    filterBR: true,
+    filterLATAM: false,
+    observation: "Sem filtro para LATAM. Com filtro para South America. Sem filtro para remote-only."
   },
   {
     name: "Greenpeace",
     category: "impact",
     url: "https://workfor.international.greenpeace.org/?_gl=1%2A5q9l3x%2A_up%2AMQ..%2A_ga%2ANzM1MzE1NTM4LjE3OTU4MTQ4NDQ.%2A_ga_94MRTN8HG4%2AczE3OTU4MTQ4NDQkbzEkZzAkdDE3OTU4MTQ4NTMkajUxJGwwJGgxMDg3MTAwODM2",
-    filterStatus: "A verificar"
+    description: "Rede internacional de campanhas ambientais que divulga oportunidades de trabalho e estágio em áreas como comunicação, tecnologia, campanhas, operações e finanças.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Entidade específica."
   },
   {
     name: "Idealist",
     category: "impact",
     url: "https://www.idealist.org/en/jobs",
-    filterStatus: "A verificar"
+    description: "Plataforma internacional que reúne vagas, estágios e oportunidades de voluntariado em organizações sem fins lucrativos e iniciativas de impacto social.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Impactpool",
     category: "impact",
     url: "https://www.impactpool.org/search",
-    filterStatus: "A verificar"
+    description: "Plataforma de carreiras especializada em oportunidades em organizações internacionais, agências da ONU, ONGs e instituições de desenvolvimento e sustentabilidade.",
+    filterBR: true,
+    filterLATAM: false,
+    observation: "Ativar o filtro de remote-only exige cadastro."
   },
   {
     name: "Mercy For Animals",
     category: "impact",
     url: "https://global.mercyforanimals.org/about/careers/",
-    filterStatus: "A verificar"
+    description: "Organização internacional dedicada à proteção de animais explorados para consumo, com oportunidades em campanhas, comunicação, pesquisa e outras áreas.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Entidade específica."
   },
   {
     name: "ONU Brasil",
     category: "impact",
     url: "https://brasil.un.org/pt-br/jobs",
-    filterStatus: "A verificar"
+    description: "Portal das Nações Unidas no Brasil que divulga oportunidades profissionais e processos seletivos relacionados às agências e entidades da ONU no país.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Entidade específica. Sem filtros de região ou trabalho remoto. Vagas direcionadas ao Brasil."
   },
   {
     name: "Plan International",
     category: "impact",
     url: "https://jobs.plan-international.org/search/?createNewAlert=false&q=&optionsFacetsDD_title=&optionsFacetsDD_facility=",
-    filterStatus: "A verificar"
+    description: "Organização humanitária e de desenvolvimento que trabalha pelos direitos das crianças e pela igualdade para meninas, com oportunidades em diferentes países e áreas profissionais.",
+    filterBR: true,
+    filterLATAM: true,
+    observation: "Possui a categoria Region of the Americas."
   },
   {
     name: "UNICEF",
     category: "impact",
     url: "https://jobs.unicef.org/jobs/search",
-    filterStatus: "A verificar"
+    description: "Agência das Nações Unidas dedicada à proteção dos direitos das crianças, com oportunidades em programas sociais, educação, saúde, comunicação, operações e outras áreas.",
+    filterBR: true,
+    filterLATAM: false,
+    observation: "Permite filtrar por país, incluindo Brasil. Trabalho remoto deve ser confirmado em cada anúncio."
   },
   {
     name: "World Wildlife Fund (WWF)",
     category: "impact",
     url: "https://careers.smartrecruiters.com/WorldWildlifeFundInc1/wwfus",
-    filterStatus: "A verificar"
+    description: "Organização internacional de conservação ambiental que atua na proteção da biodiversidade, dos ecossistemas e no enfrentamento das mudanças climáticas.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Página específica do WWF-US. Não apresenta filtro geográfico nessa página."
   }
 ];
