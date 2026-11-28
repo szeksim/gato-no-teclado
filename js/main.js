@@ -10,12 +10,43 @@ document.addEventListener("DOMContentLoaded", () => {
     title.textContent = source.name;
 
     const description = document.createElement("p");
+    description.className = "job-description";
     description.textContent =
-      "Acesse a plataforma para consultar oportunidades disponíveis.";
+      source.description || "Descrição em breve.";
 
-    const filterTag = document.createElement("span");
-    filterTag.className = "filter-tag";
-    filterTag.textContent = source.filterStatus;
+    const tagsContainer = document.createElement("div");
+    tagsContainer.className = "job-tags";
+
+    if (typeof source.filterBR === "boolean" &&
+        typeof source.filterLATAM === "boolean") {
+
+      if (source.filterBR) {
+        const tagBR = document.createElement("span");
+        tagBR.className = "filter-tag filter-br";
+        tagBR.textContent = "Filtro BR";
+        tagsContainer.appendChild(tagBR);
+      }
+
+      if (source.filterLATAM) {
+        const tagLATAM = document.createElement("span");
+        tagLATAM.className = "filter-tag filter-latam";
+        tagLATAM.textContent = "Filtro LATAM";
+        tagsContainer.appendChild(tagLATAM);
+      }
+
+      if (!source.filterBR && !source.filterLATAM) {
+        const tagNone = document.createElement("span");
+        tagNone.className = "filter-tag filter-none";
+        tagNone.textContent = "Sem filtro";
+        tagsContainer.appendChild(tagNone);
+      }
+
+    } else {
+      const tagPending = document.createElement("span");
+      tagPending.className = "filter-tag filter-pending";
+      tagPending.textContent = "A verificar";
+      tagsContainer.appendChild(tagPending);
+    }
 
     const link = document.createElement("a");
     link.className = "job-link";
@@ -23,6 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     link.textContent = "Visitar plataforma →";
+
     link.setAttribute(
       "aria-label",
       `Visitar ${source.name} em uma nova aba`
@@ -30,7 +62,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
     card.appendChild(title);
     card.appendChild(description);
-    card.appendChild(filterTag);
+    card.appendChild(tagsContainer);
+
+    if (source.observation) {
+      const observation = document.createElement("p");
+      observation.className = "job-observation";
+      observation.textContent = source.observation;
+      card.appendChild(observation);
+    }
+
     card.appendChild(link);
 
     return card;
@@ -48,7 +88,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     let currentPage = 0;
-
     const totalPages = Math.ceil(sources.length / ITEMS_PER_PAGE);
 
     function renderPage() {
