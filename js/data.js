@@ -4,41 +4,56 @@ const jobSources = [
   // GERAL — ORDEM ALFABÉTICA
   // =====================================
 
+
   {
     name: "Built In",
     category: "general",
     url: "https://builtin.com/jobs",
-    filterStatus: "A verificar"
+    description: "Plataforma de busca de empregos com foco em empresas de tecnologia, startups e oportunidades em diferentes áreas.",
+    filterBR: true,
+    filterLATAM: false
   },
   {
     name: "GeekHunter",
     category: "general",
     url: "https://www.geekhunter.com/pt/vagas",
-    filterStatus: "A verificar"
+    description: "Plataforma brasileira de recrutamento que conecta profissionais a empresas, com foco em oportunidades de tecnologia.",
+    filterBR: false,
+    filterLATAM: false,
+    observation: "Sem filtros de países. Vagas direcionadas ao Brasil."
   },
   {
     name: "Glassdoor",
     category: "general",
     url: "https://www.glassdoor.com.br/Job/index.htm",
-    filterStatus: "A verificar"
+    description: "Plataforma de empregos que também reúne avaliações de empresas, informações salariais e opiniões de profissionais.",
+    filterBR: true,
+    filterLATAM: false
   },
   {
     name: "Gupy",
     category: "general",
     url: "https://portal.gupy.io/job-search/sortBy=publishedDate",
-    filterStatus: "A verificar"
+    description: "Plataforma brasileira de recrutamento que reúne oportunidades de emprego de diversas empresas.",
+    filterBR: true,
+    filterLATAM: false
   },
   {
     name: "HiringCafe",
     category: "general",
     url: "https://hiringcafe.com/",
-    filterStatus: "A verificar"
+    description: "Mecanismo de busca de empregos que reúne oportunidades publicadas em páginas de carreira das empresas.",
+    filterBR: true,
+    filterLATAM: false,
+    observation: "Não tem filtro LATAM, mas tem filtro South America."
   },
   {
     name: "HiringTempo",
     category: "general",
     url: "https://www.hiringtempo.com/jobs",
-    filterStatus: "A verificar"
+    description: "Plataforma de busca de empregos com oportunidades remotas e filtros para explorar vagas internacionais.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Himalayas",
