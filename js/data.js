@@ -62,7 +62,7 @@ const jobSources = [
     filterStatus: "A verificar"
   },
   {
-    name: "Job na Gringa",
+    name: "jobnagringa",
     category: "general",
     url: "https://app.jobnagringa.com.br/search",
     filterStatus: "A verificar"
