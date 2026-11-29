@@ -864,3 +864,23 @@ select {
   display: inline-block;
   text-align: center;
 }
+
+/* Contato — alinhamento à esquerda */
+
+#contato.contact-section {
+  text-align: left;
+}
+
+#contato.contact-section h2 {
+  text-align: left;
+}
+
+#contato.contact-section p {
+  margin-left: 0;
+  margin-right: 0;
+  text-align: left;
+}
+
+#contato.contact-section .contact-link {
+  text-align: left;
+}
