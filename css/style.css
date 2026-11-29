@@ -1022,3 +1022,44 @@ select {
 #recursos .job-card {
   background: #FAF5ED;
 }
+/* Card de introdução das oportunidades */
+
+.jobs-intro-card {
+  background: #FAF5ED;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin: 0 0 28px;
+  max-width: 100%;
+}
+
+.jobs-intro-card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.jobs-intro-card p:last-child {
+  margin-bottom: 0;
+}
+
+.jobs-intro-card strong {
+  color: var(--brown);
+}
+
+.jobs-intro-card .category-descriptions {
+  margin-top: 18px;
+  padding-left: 16px;
+  border-left: 2px solid var(--cream);
+}
+
+.jobs-intro-card .category-descriptions p {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .jobs-intro-card {
+    padding: 20px;
+  }
+}
