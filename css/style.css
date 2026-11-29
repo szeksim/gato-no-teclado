@@ -592,7 +592,8 @@ select {
 }
 
 #recursos::before,
-#joguinho::before {
+#joguinho::before,
+#contato::before {
   content: "";
   position: absolute;
   top: 0;
@@ -610,7 +611,8 @@ select {
 }
 
 #recursos::after,
-#joguinho::after {
+#joguinho::after,
+#contato::after {
   content: "✦";
   position: absolute;
   top: -11px;
