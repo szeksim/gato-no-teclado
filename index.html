@@ -8,7 +8,7 @@
   <meta name="description" content="Gato no Teclado: um diretório de oportunidades de trabalho remoto e recursos para job seekers.">
 
   <title>Gato no Teclado | Trabalho remoto</title>
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,27 +18,32 @@
 
 <body>
 
+  <!-- HEADER -->
   <header class="site-header">
     <a href="#" class="logo">
-    <span class="logo-mark" aria-hidden="true">🐾</span>
-    <span>Gato no Teclado</span>
-  </a>
+      <span class="logo-mark" aria-hidden="true">🐾</span>
+      <span>Gato no Teclado</span>
+    </a>
 
-  <nav class="main-nav" aria-label="Navegação principal">
-    <a href="#vagas" class="nav-link nav-link-primary">
-      Vagas
-    </a>
-    <a href="#recursos" class="nav-link">
-      Recursos
-    </a>
-    <a href="#joguinho" class="nav-link">
-      Joguinho
-    </a>
-  </nav>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#vagas" class="nav-link nav-link-primary">
+        Vagas
+      </a>
+      <a href="#recursos" class="nav-link">
+        Recursos
+      </a>
+      <a href="#joguinho" class="nav-link">
+        Joguinho
+      </a>
+      <a href="#contato" class="nav-link">
+        Contato
+      </a>
+    </nav>
   </header>
 
   <main>
 
+    <!-- HERO -->
     <section class="hero">
       <p class="eyebrow">SEU PRÓXIMO CAPÍTULO COMEÇA AQUI</p>
 
@@ -48,108 +53,166 @@
         Um espaço para descobrir oportunidades remotas,
         explorar recursos e continuar aprendendo.
       </p>
-      
-  </section>
+    </section>
 
+    <!-- VAGAS -->
     <section id="vagas" class="jobs-section">
 
       <h2>Encontre oportunidades</h2>
-      
+
+      <!-- FILTROS GLOBAIS -->
       <div class="global-filters" id="global-filters">
         <button class="filter-button active" data-filter="all" aria-pressed="true">
           Todas
         </button>
+
         <button class="filter-button" data-filter="br" aria-pressed="false">
           Filtro BR
         </button>
+
         <button class="filter-button" data-filter="latam" aria-pressed="false">
           Filtro LATAM
         </button>
+
         <button class="filter-button" data-filter="both" aria-pressed="false">
           Filtro BR e LATAM
         </button>
+
         <button class="filter-button" data-filter="none" aria-pressed="false">
           Sem filtro
         </button>
+
         <button class="filter-clear" id="clear-filters">
           Limpar filtro
         </button>
       </div>
 
+      <!-- GERAL -->
       <div id="general-jobs" class="carousel-section">
         <h3>Geral</h3>
+
         <div class="carousel-wrapper">
-          <button class="carousel-button" id="general-prev" aria-label="Plataformas anteriores">‹</button>
+          <button
+            class="carousel-button"
+            id="general-prev"
+            aria-label="Plataformas anteriores"
+          >‹</button>
+
           <div class="jobs-grid" id="general-cards"></div>
-          <button class="carousel-button" id="general-next" aria-label="Próximas plataformas">›</button>
+
+          <button
+            class="carousel-button"
+            id="general-next"
+            aria-label="Próximas plataformas"
+          >›</button>
         </div>
+
         <p class="carousel-counter" id="general-counter"></p>
       </div>
 
+      <!-- IMPACTO SOCIAL -->
       <div id="social-impact" class="carousel-section">
         <h3>Impacto Social</h3>
+
         <div class="carousel-wrapper">
-          <button class="carousel-button" id="impact-prev" aria-label="Plataformas anteriores">‹</button>
+          <button
+            class="carousel-button"
+            id="impact-prev"
+            aria-label="Plataformas anteriores"
+          >‹</button>
+
           <div class="jobs-grid" id="impact-cards"></div>
-          <button class="carousel-button" id="impact-next" aria-label="Próximas plataformas">›</button>
+
+          <button
+            class="carousel-button"
+            id="impact-next"
+            aria-label="Próximas plataformas"
+          >›</button>
         </div>
+
         <p class="carousel-counter" id="impact-counter"></p>
       </div>
 
     </section>
 
+    <!-- RECURSOS -->
+    <section id="recursos">
+      <h2>Recursos para Job Seekers</h2>
 
-<section id="recursos">
-  <h2>Recursos para Job Seekers</h2>
-  <p>Ferramentas e materiais para ajudar você a organizar sua busca, preparar-se para entrevistas e desenvolver sua carreira.</p>
+      <p>
+        Ferramentas e materiais para ajudar você a organizar sua busca,
+        preparar-se para entrevistas e desenvolver sua carreira.
+      </p>
 
-  <div class="jobs-grid">
+      <div class="jobs-grid">
 
-    <article class="job-card">
-      <h4>Eztrackr</h4>
-      <p>Organize e acompanhe suas candidaturas, entrevistas e contatos em um só lugar. Também oferece ferramentas de inteligência artificial para apoiar sua busca por emprego.</p>
-      <a
-        class="job-link"
-        href="https://eztrackr.app/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Acessar ferramenta →
-      </a>
-    </article>
+        <article class="job-card">
+          <h4>Eztrackr</h4>
 
-    <article class="job-card">
-      <h4>Free Mock Interview</h4>
-      <p>Pratique entrevistas de emprego com simulações por voz e receba feedback para melhorar suas respostas e ganhar confiança.</p>
-      <a
-        class="job-link"
-        href="https://freemockinterview.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Praticar entrevista →
-      </a>
-    </article>
+          <p>
+            Organize e acompanhe suas candidaturas, entrevistas e contatos
+            em um só lugar. Também oferece ferramentas de inteligência
+            artificial para apoiar sua busca por emprego.
+          </p>
 
-    <article class="job-card">
-      <h4>AI Prompts for Smarter Job Hunting</h4>
-      <p>Artigo com exemplos de prompts de inteligência artificial para pesquisar oportunidades, analisar descrições de vagas e tornar sua busca mais estratégica.</p>
-      <a
-        class="job-link"
-        href="https://medium.com/@vpulec/ai-prompts-for-smarter-job-hunting-2139def5daea"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Ler artigo →
-      </a>
-    </article>
+          <a
+            class="job-link"
+            href="https://eztrackr.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Acessar ferramenta →
+          </a>
+        </article>
 
-  </div>
-</section>
+        <article class="job-card">
+          <h4>Free Mock Interview</h4>
 
+          <p>
+            Pratique entrevistas de emprego com simulações por voz e receba
+            feedback para melhorar suas respostas e ganhar confiança.
+          </p>
+
+          <a
+            class="job-link"
+            href="https://freemockinterview.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Praticar entrevista →
+          </a>
+        </article>
+
+        <article class="job-card">
+          <h4>AI Prompts for Smarter Job Hunting</h4>
+
+          <p>
+            Artigo com exemplos de prompts de inteligência artificial para
+            pesquisar oportunidades, analisar descrições de vagas e tornar
+            sua busca mais estratégica.
+          </p>
+
+          <a
+            class="job-link"
+            href="https://medium.com/@vpulec/ai-prompts-for-smarter-job-hunting-2139def5daea"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ler artigo →
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- JOGUINHO -->
     <section id="joguinho">
       <h2>Uma pausa para brincar</h2>
-      <p>Nosso joguinho está aqui para deixar sua busca por oportunidades mais divertida!</p>
+
+      <p>
+        Nosso joguinho está aqui para deixar sua busca por oportunidades
+        mais divertida!
+      </p>
 
       <div class="game-container">
         <iframe
@@ -162,13 +225,34 @@
       </div>
     </section>
 
+    <!-- CONTATO -->
+    <section id="contato" class="contact-section">
+      <h2>Vamos nos conectar?</h2>
+
+      <p>
+        Tem alguma sugestão, encontrou uma oportunidade interessante
+        ou simplesmente quer trocar uma ideia?
+      </p>
+
+      <a
+        href="https://www.linkedin.com/in/amanda-j-simao/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-link"
+      >
+        Conecte-se comigo no LinkedIn ↗
+      </a>
+    </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <p>Feito com carinho e algumas patinhas. 🐾</p>
     <p>Gato no Teclado © 2026</p>
   </footer>
 
+  <!-- SCRIPTS -->
   <script src="js/data.js"></script>
   <script src="js/main.js"></script>
 
