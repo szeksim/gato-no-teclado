@@ -41,11 +41,9 @@ Os filtros ajudam a identificar quais plataformas oferecem opções de localiza�
 
 ## 🔄 Atualizações
 
-O projeto utiliza automação para coletar e organizar oportunidades de diferentes fontes.
+O diretório reúne plataformas e fontes de oportunidades de trabalho remoto, organizadas para facilitar a busca de quem está no Brasil e na América Latina.
 
-A coleta é executada diariamente por meio do GitHub Actions, com o objetivo de manter o diretório atualizado e facilitar a descoberta de novas oportunidades.
-
-As informações e os critérios de elegibilidade devem sempre ser conferidos diretamente na plataforma de origem.
+As informações sobre vagas, requisitos e localização podem mudar. Por isso, recomendamos sempre consultar a plataforma de origem.
 
 ## 🛠️ Tecnologias utilizadas
 
