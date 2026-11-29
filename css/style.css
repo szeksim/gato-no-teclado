@@ -173,7 +173,7 @@ section h2 {
 }
 
 .job-card {
-  background: var(--surface);
+  background: #FAF5ED;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 24px;
