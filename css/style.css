@@ -535,3 +535,33 @@ footer {
     margin-left: 0;
   }
 }
+
+/* Carrossel com dois cards no celular */
+
+@media (max-width: 520px) {
+  .carousel-wrapper .jobs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .carousel-wrapper .job-card {
+    min-width: 0;
+    min-height: 250px;
+    padding: 12px;
+  }
+
+  .carousel-wrapper .job-card h4 {
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+
+  .carousel-wrapper .job-card p {
+    font-size: 0.8rem;
+    overflow-wrap: anywhere;
+  }
+
+  .carousel-wrapper .filter-tag {
+    font-size: 0.7rem;
+    padding: 6px 8px;
+  }
+}
