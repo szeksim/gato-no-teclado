@@ -463,3 +463,7 @@ footer {
   border: none;
   display: block;
 }
+
+#recursos > p {
+  margin-bottom: 24px;
+}
