@@ -582,3 +582,43 @@ textarea,
 select {
   font-family: 'Inter', sans-serif;
 }
+
+/* Divisores decorativos */
+
+#recursos,
+#joguinho {
+  position: relative;
+  border-top: none;
+}
+
+#recursos::before,
+#joguinho::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--cream) 18%,
+    var(--caramel) 50%,
+    var(--cream) 82%,
+    transparent
+  );
+}
+
+#recursos::after,
+#joguinho::after {
+  content: "✦";
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 14px;
+  background: var(--background);
+  color: var(--caramel);
+  font-family: 'Lora', serif;
+  font-size: 16px;
+}
