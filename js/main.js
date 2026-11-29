@@ -1,6 +1,9 @@
 
 document.addEventListener("DOMContentLoaded", () => {
-  const ITEMS_PER_PAGE = 6;
+
+  function getItemsPerPage() {
+    return window.matchMedia("(max-width: 520px)").matches ? 2 : 6;
+  }
 
   function createJobCard(source) {
     const card = document.createElement("article");
@@ -21,6 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
       typeof source.filterBR === "boolean" &&
       typeof source.filterLATAM === "boolean"
     ) {
+
       if (source.filterBR) {
         const tagBR = document.createElement("span");
         tagBR.className = "filter-tag filter-br";
@@ -41,6 +45,7 @@ document.addEventListener("DOMContentLoaded", () => {
         tagNone.textContent = "Sem filtro";
         tagsContainer.appendChild(tagNone);
       }
+
     } else {
       const tagPending = document.createElement("span");
       tagPending.className = "filter-tag filter-pending";
@@ -93,17 +98,18 @@ document.addEventListener("DOMContentLoaded", () => {
     function renderPage() {
       container.innerHTML = "";
 
-      const totalPages = Math.ceil(sources.length / ITEMS_PER_PAGE);
+      const itemsPerPage = getItemsPerPage();
+      const totalPages = Math.ceil(sources.length / itemsPerPage);
 
       if (currentPage >= totalPages) {
         currentPage = Math.max(0, totalPages - 1);
       }
 
-      const start = currentPage * ITEMS_PER_PAGE;
+      const start = currentPage * itemsPerPage;
 
       const visibleSources = sources.slice(
         start,
-        start + ITEMS_PER_PAGE
+        start + itemsPerPage
       );
 
       visibleSources.forEach(source => {
@@ -119,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
       } else {
         const firstItem = start + 1;
         const lastItem = Math.min(
-          start + ITEMS_PER_PAGE,
+          start + itemsPerPage,
           sources.length
         );
 
@@ -136,7 +142,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     nextButton.addEventListener("click", () => {
-      const totalPages = Math.ceil(sources.length / ITEMS_PER_PAGE);
+      const totalPages = Math.ceil(
+        sources.length / getItemsPerPage()
+      );
 
       if (currentPage < totalPages - 1) {
         currentPage++;
@@ -144,16 +152,21 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
 
-    function updateSources(newSources) {
-      sources = newSources;
+    const mobileQuery = window.matchMedia("(max-width: 520px)");
+
+    mobileQuery.addEventListener("change", () => {
       currentPage = 0;
       renderPage();
-    }
+    });
 
     renderPage();
 
     return {
-      updateSources
+      updateSources(newSources) {
+        sources = newSources;
+        currentPage = 0;
+        renderPage();
+      }
     };
   }
 
@@ -257,4 +270,5 @@ document.addEventListener("DOMContentLoaded", () => {
   console.log("Gato no Teclado iniciado!");
   console.log("Fontes gerais:", generalSources.length);
   console.log("Fontes de impacto social:", impactSources.length);
+
 });
