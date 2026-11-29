@@ -768,3 +768,51 @@ select {
     transparent 100%
   );
 }
+
+/* Seção de contato */
+
+.contact-section {
+  position: relative;
+  max-width: var(--container);
+  margin: 0 auto 80px;
+  padding: 55px 24px;
+  border-top: none;
+  text-align: center;
+}
+
+.contact-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--caramel),
+    transparent
+  );
+}
+
+.contact-section h2 {
+  font-family: 'Lora', serif;
+  margin-bottom: 16px;
+}
+
+.contact-section p {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.contact-link {
+  color: var(--blue-deep);
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--blue-secondary);
+  text-decoration: underline;
+}
