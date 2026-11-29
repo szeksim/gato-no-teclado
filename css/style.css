@@ -981,3 +981,13 @@ select {
   z-index: 1000;
   width: 100%;
 }
+#contato.contact-section p {
+  max-width: none;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  #contato.contact-section p {
+    white-space: normal;
+  }
+}
