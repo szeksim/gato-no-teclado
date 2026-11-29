@@ -769,15 +769,15 @@ select {
   );
 }
 
-/* Seção de contato */
+/* Seção de contato — layout refinado */
 
 .contact-section {
   position: relative;
   max-width: var(--container);
   margin: 0 auto 80px;
-  padding: 55px 24px;
-  border-top: none;
+  padding: 65px 24px 55px;
   text-align: center;
+  border-top: none;
 }
 
 .contact-section::before {
@@ -797,17 +797,24 @@ select {
 
 .contact-section h2 {
   font-family: 'Lora', serif;
-  margin-bottom: 16px;
+  font-size: 1.8rem;
+  margin-bottom: 18px;
+  color: var(--chocolate);
 }
 
 .contact-section p {
+  max-width: 620px;
+  margin: 0 auto 24px;
   color: var(--muted);
-  margin-bottom: 22px;
+  font-size: 0.95rem;
+  line-height: 1.7;
 }
 
 .contact-link {
+  display: inline-block;
   color: var(--blue-deep);
   font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
   font-weight: 600;
   transition: color 0.2s ease;
 }
@@ -815,4 +822,14 @@ select {
 .contact-link:hover {
   color: var(--blue-secondary);
   text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 45px 24px;
+  }
+
+  .contact-section h2 {
+    font-size: 1.5rem;
+  }
 }
