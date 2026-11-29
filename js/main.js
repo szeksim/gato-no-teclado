@@ -17,9 +17,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const tagsContainer = document.createElement("div");
     tagsContainer.className = "job-tags";
 
-    if (typeof source.filterBR === "boolean" &&
-        typeof source.filterLATAM === "boolean") {
-
+    if (
+      typeof source.filterBR === "boolean" &&
+      typeof source.filterLATAM === "boolean"
+    ) {
       if (source.filterBR) {
         const tagBR = document.createElement("span");
         tagBR.className = "filter-tag filter-br";
@@ -40,7 +41,6 @@ document.addEventListener("DOMContentLoaded", () => {
         tagNone.textContent = "Sem filtro";
         tagsContainer.appendChild(tagNone);
       }
-
     } else {
       const tagPending = document.createElement("span");
       tagPending.className = "filter-tag filter-pending";
@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
     return card;
   }
 
-  function setupCarousel(sources, prefix) {
+  function setupCarousel(initialSources, prefix) {
     const container = document.getElementById(`${prefix}-cards`);
     const previousButton = document.getElementById(`${prefix}-prev`);
     const nextButton = document.getElementById(`${prefix}-next`);
@@ -84,16 +84,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!container || !previousButton || !nextButton || !counter) {
       console.error(`Elementos do carrossel ${prefix} não encontrados.`);
-      return;
+      return null;
     }
 
+    let sources = initialSources;
     let currentPage = 0;
-    const totalPages = Math.ceil(sources.length / ITEMS_PER_PAGE);
 
     function renderPage() {
       container.innerHTML = "";
 
+      const totalPages = Math.ceil(sources.length / ITEMS_PER_PAGE);
+
+      if (currentPage >= totalPages) {
+        currentPage = Math.max(0, totalPages - 1);
+      }
+
       const start = currentPage * ITEMS_PER_PAGE;
+
       const visibleSources = sources.slice(
         start,
         start + ITEMS_PER_PAGE
@@ -104,13 +111,17 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       previousButton.disabled = currentPage === 0;
-      nextButton.disabled = currentPage >= totalPages - 1;
+      nextButton.disabled =
+        totalPages === 0 || currentPage >= totalPages - 1;
 
       if (sources.length === 0) {
-        counter.textContent = "Nenhuma plataforma cadastrada.";
+        counter.textContent = "Nenhuma plataforma encontrada.";
       } else {
         const firstItem = start + 1;
-        const lastItem = Math.min(start + ITEMS_PER_PAGE, sources.length);
+        const lastItem = Math.min(
+          start + ITEMS_PER_PAGE,
+          sources.length
+        );
 
         counter.textContent =
           `Mostrando ${firstItem}–${lastItem} de ${sources.length} plataformas`;
@@ -125,13 +136,25 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     nextButton.addEventListener("click", () => {
+      const totalPages = Math.ceil(sources.length / ITEMS_PER_PAGE);
+
       if (currentPage < totalPages - 1) {
         currentPage++;
         renderPage();
       }
     });
 
+    function updateSources(newSources) {
+      sources = newSources;
+      currentPage = 0;
+      renderPage();
+    }
+
     renderPage();
+
+    return {
+      updateSources
+    };
   }
 
   if (typeof jobSources === "undefined") {
@@ -147,8 +170,89 @@ document.addEventListener("DOMContentLoaded", () => {
     source => source.category === "impact"
   );
 
-  setupCarousel(generalSources, "general");
-  setupCarousel(impactSources, "impact");
+  const generalCarousel = setupCarousel(
+    generalSources,
+    "general"
+  );
+
+  const impactCarousel = setupCarousel(
+    impactSources,
+    "impact"
+  );
+
+  // Configuração dos filtros globais
+
+  const filterRules = {
+    all: source => true,
+
+    br: source =>
+      source.filterBR === true &&
+      source.filterLATAM === false,
+
+    latam: source =>
+      source.filterBR === false &&
+      source.filterLATAM === true,
+
+    both: source =>
+      source.filterBR === true &&
+      source.filterLATAM === true,
+
+    none: source =>
+      source.filterBR === false &&
+      source.filterLATAM === false
+  };
+
+  const filterButtons = document.querySelectorAll(
+    ".filter-button"
+  );
+
+  const clearFiltersButton = document.getElementById(
+    "clear-filters"
+  );
+
+  function applyFilter(filterName) {
+    const filterRule = filterRules[filterName];
+
+    if (!filterRule) {
+      console.error(`Filtro desconhecido: ${filterName}`);
+      return;
+    }
+
+    const filteredGeneral = generalSources.filter(filterRule);
+    const filteredImpact = impactSources.filter(filterRule);
+
+    if (generalCarousel) {
+      generalCarousel.updateSources(filteredGeneral);
+    }
+
+    if (impactCarousel) {
+      impactCarousel.updateSources(filteredImpact);
+    }
+
+    filterButtons.forEach(button => {
+      const isActive = button.dataset.filter === filterName;
+
+      button.classList.toggle("active", isActive);
+      button.setAttribute("aria-pressed", String(isActive));
+    });
+
+    console.log("Filtro aplicado:", filterName);
+    console.log("Plataformas gerais:", filteredGeneral.length);
+    console.log("Plataformas de impacto:", filteredImpact.length);
+  }
+
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      const filterName = button.dataset.filter;
+      applyFilter(filterName);
+    });
+  });
+
+  if (clearFiltersButton) {
+    clearFiltersButton.addEventListener("click", () => {
+      applyFilter("all");
+    });
+  }
 
   console.log("Gato no Teclado iniciado!");
   console.log("Fontes gerais:", generalSources.length);
