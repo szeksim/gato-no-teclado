@@ -1019,3 +1019,6 @@ select {
 .category-descriptions strong {
   color: var(--brown);
 }
+#recursos .job-card {
+  background: #FAF5ED;
+}
