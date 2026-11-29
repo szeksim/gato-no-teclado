@@ -746,3 +746,19 @@ select {
     text-align: center;
   }
 }
+
+/* Detalhe ornamental do Hero */
+
+.hero {
+  position: relative;
+}
+
+.hero::after {
+  content: "✦";
+  display: block;
+  width: fit-content;
+  margin: 30px auto 0;
+  color: var(--caramel);
+  font-family: 'Lora', serif;
+  font-size: 20px;
+}
