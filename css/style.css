@@ -884,3 +884,21 @@ select {
 #contato.contact-section .contact-link {
   text-align: left;
 }
+
+/* Espaçamento padronizado entre seções */
+
+#recursos,
+#joguinho,
+#contato {
+  margin-bottom: 40px;
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+/* Espaçamento entre títulos e conteúdo */
+
+#recursos h2,
+#joguinho h2,
+#contato h2 {
+  margin-bottom: 18px;
+}
