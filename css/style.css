@@ -991,3 +991,31 @@ select {
     white-space: normal;
   }
 }
+
+/* Introdução da seção de oportunidades */
+
+.jobs-intro {
+  margin: -10px 0 28px;
+  max-width: 950px;
+}
+
+.jobs-intro p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.category-descriptions {
+  margin-top: 18px;
+  padding-left: 16px;
+  border-left: 2px solid var(--cream);
+}
+
+.category-descriptions p {
+  margin-bottom: 8px;
+}
+
+.category-descriptions strong {
+  color: var(--brown);
+}
