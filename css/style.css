@@ -923,3 +923,52 @@ select {
   margin-bottom: 18px;
   text-align: left;
 }
+
+/* Cabeçalho com fundo igual ao rodapé */
+
+.site-header {
+  max-width: none;
+  width: 100%;
+  padding: 26px max(24px, calc((100% - 1120px) / 2));
+  background: var(--brown);
+  border-bottom: none;
+  position: relative;
+}
+
+/* Remove o divisor decorativo anterior */
+.site-header::after {
+  display: none;
+}
+
+/* Logo */
+.site-header .logo {
+  color: var(--cream-light);
+}
+
+/* Navegação */
+.site-header .main-nav .nav-link {
+  color: var(--cream-light);
+}
+
+.site-header .main-nav .nav-link:hover {
+  background: rgba(243, 233, 217, 0.12);
+  color: #FFFFFF;
+}
+
+/* Link principal */
+.site-header .main-nav .nav-link-primary {
+  background: var(--cream-light);
+  color: var(--brown);
+}
+
+.site-header .main-nav .nav-link-primary:hover {
+  background: var(--cream);
+  color: var(--brown);
+}
+
+/* Ajuste para celular */
+@media (max-width: 768px) {
+  .site-header {
+    padding: 20px 16px;
+  }
+}
