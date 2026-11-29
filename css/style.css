@@ -1063,3 +1063,21 @@ select {
     padding: 20px;
   }
 }
+/* Ajuste da rolagem dos links de navegação */
+
+#vagas,
+#recursos,
+#joguinho,
+#contato {
+  scroll-margin-top: 110px;
+}
+
+/* Ajuste para o cabeçalho maior no celular */
+@media (max-width: 768px) {
+  #vagas,
+  #recursos,
+  #joguinho,
+  #contato {
+    scroll-margin-top: 145px;
+  }
+}
