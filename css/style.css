@@ -745,3 +745,26 @@ select {
   .hero-actions a {
     text-align: center;
   }
+/* Divisor do cabeçalho */
+
+.site-header {
+  position: relative;
+  border-bottom: none;
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 24px;
+  right: 24px;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--cream) 18%,
+    var(--caramel) 50%,
+    var(--cream) 82%,
+    transparent
+  );
+}
