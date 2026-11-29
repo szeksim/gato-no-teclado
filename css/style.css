@@ -467,3 +467,71 @@ footer {
 #recursos > p {
   margin-bottom: 24px;
 }
+
+
+/* Filtros globais */
+
+.global-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 24px 0 32px;
+}
+
+.filter-button,
+.filter-clear {
+  padding: 10px 16px;
+  border: 1px solid #768CA3;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #455D75;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-button:hover,
+.filter-clear:hover {
+  background-color: #E3E9EF;
+}
+
+.filter-button.active {
+  background-color: #455D75;
+  border-color: #455D75;
+  color: #FFFFFF;
+}
+
+.filter-clear {
+  margin-left: auto;
+  border-color: #D2BBA8;
+  color: #6B7B88;
+}
+
+.filter-clear:hover {
+  background-color: #F3E9D9;
+}
+
+.filter-button:focus-visible,
+.filter-clear:focus-visible {
+  outline: 2px solid #455D75;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .global-filters {
+    gap: 8px;
+  }
+
+  .filter-button,
+  .filter-clear {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .filter-clear {
+    margin-left: 0;
+  }
+}
