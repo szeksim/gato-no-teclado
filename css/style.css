@@ -833,3 +833,31 @@ select {
     font-size: 1.5rem;
   }
 }
+
+/* Correção de alinhamento da seção de contato */
+
+#contato.contact-section {
+  display: block;
+  width: calc(100% - 48px);
+  max-width: var(--container);
+  margin: 0 auto 80px;
+  padding: 65px 24px 55px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+#contato.contact-section h2 {
+  text-align: center;
+}
+
+#contato.contact-section p {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+#contato.contact-section .contact-link {
+  display: inline-block;
+  text-align: center;
+}
