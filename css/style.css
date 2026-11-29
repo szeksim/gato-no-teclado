@@ -902,3 +902,24 @@ select {
 #contato h2 {
   margin-bottom: 18px;
 }
+
+/* Ajustes de espaçamento — Joguinho e Contato */
+
+/* Diminui o espaço depois do jogo */
+#joguinho {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+}
+
+/* Aproxima o título Contato do divisor */
+#contato.contact-section {
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+/* Mantém o título alinhado à esquerda */
+#contato.contact-section h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  text-align: left;
+}
