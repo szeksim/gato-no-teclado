@@ -266,6 +266,14 @@ const jobSources = [
     filterLATAM: true
   },
   {
+    name: "Laboratorio de Emprendimientos Sociales",
+    category: "impact",
+    url: "https://www.emprendimientosocial.org/pt/carreiras",
+    description: "Iniciativa voltada ao empreendedorismo social e à transformação de desafios sociais em soluções.",
+    filterBR: false,
+    filterLATAM: false
+  },
+  {
     name: "Impactpool",
     category: "impact",
     url: "https://www.impactpool.org/search",
