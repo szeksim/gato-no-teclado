@@ -1,6 +1,72 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
+  // =====================================
+  // NAVEGAÇÃO DINÂMICA
+  // =====================================
+
+  const navLinks = document.querySelectorAll(
+    ".main-nav .nav-link"
+  );
+
+  const sections = document.querySelectorAll(
+    "#vagas, #recursos, #joguinho, #contato"
+  );
+
+  const header = document.querySelector(".site-header");
+
+  function updateActiveNavigation() {
+    // Não destacar nenhum botão no topo da página
+    if (window.scrollY < 80) {
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+      });
+      return;
+    }
+
+    const headerHeight = header
+      ? header.offsetHeight
+      : 0;
+
+    const activationPoint = headerHeight + 80;
+
+    let currentSection = null;
+
+    sections.forEach(section => {
+      const sectionTop = section.getBoundingClientRect().top;
+
+      if (sectionTop <= activationPoint) {
+        currentSection = section;
+      }
+    });
+
+    navLinks.forEach(link => {
+      const isActive = currentSection &&
+        link.getAttribute("href") === `#${currentSection.id}`;
+
+      link.classList.toggle("active", Boolean(isActive));
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    updateActiveNavigation,
+    { passive: true }
+  );
+
+  window.addEventListener(
+    "resize",
+    updateActiveNavigation
+  );
+
+  // Verifica o estado inicial
+  updateActiveNavigation();
+
+
+  // =====================================
+  // CONFIGURAÇÃO DOS CARROSSEIS
+  // =====================================
+
   function getItemsPerPage() {
     return window.matchMedia("(max-width: 520px)").matches ? 2 : 6;
   }
@@ -80,6 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     return card;
   }
+
 
   function setupCarousel(initialSources, prefix) {
     const container = document.getElementById(`${prefix}-cards`);
@@ -170,6 +237,11 @@ document.addEventListener("DOMContentLoaded", () => {
     };
   }
 
+
+  // =====================================
+  // CARREGAMENTO DAS PLATAFORMAS
+  // =====================================
+
   if (typeof jobSources === "undefined") {
     console.error("Os dados das plataformas não foram encontrados.");
     return;
@@ -193,7 +265,10 @@ document.addEventListener("DOMContentLoaded", () => {
     "impact"
   );
 
-  // Configuração dos filtros globais
+
+  // =====================================
+  // FILTROS GLOBAIS
+  // =====================================
 
   const filterRules = {
     all: source => true,
@@ -267,8 +342,14 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+
+  // =====================================
+  // MENSAGENS DE INICIALIZAÇÃO
+  // =====================================
+
   console.log("Gato no Teclado iniciado!");
   console.log("Fontes gerais:", generalSources.length);
   console.log("Fontes de impacto social:", impactSources.length);
 
 });
+
