@@ -2,6 +2,16 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <!-- GOOGLE ANALYTICS 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZT1TQD2QKT"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ZT1TQD2QKT');
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -175,7 +185,6 @@
 
       <div class="carousel-wrapper">
 
-        <!-- SETA ANTERIOR -->
         <button
           type="button"
           class="carousel-button"
@@ -184,7 +193,6 @@
           disabled
         >‹</button>
 
-        <!-- CARDS -->
         <div class="jobs-grid" id="resources-cards">
 
           <article class="job-card">
@@ -261,7 +269,6 @@
 
         </div>
 
-        <!-- SETA PRÓXIMA -->
         <button
           type="button"
           class="carousel-button"
@@ -269,7 +276,6 @@
           aria-label="Próximos recursos"
         >›</button>
 
-        <!-- CONTADOR -->
         <span id="resources-counter" class="carousel-counter">
           Mostrando 1–3 de 4 recursos
         </span>
