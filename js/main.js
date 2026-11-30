@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const header = document.querySelector(".site-header");
 
   function updateActiveNavigation() {
+
     // Não destacar nenhum botão no topo da página
     if (window.scrollY < 80) {
       navLinks.forEach(link => {
@@ -24,6 +25,24 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
+    // Verificar se chegou ao final da página
+    const pageBottom =
+      window.scrollY + window.innerHeight;
+
+    const documentHeight =
+      document.documentElement.scrollHeight;
+
+    if (pageBottom >= documentHeight - 5) {
+      navLinks.forEach(link => {
+        link.classList.toggle(
+          "active",
+          link.getAttribute("href") === "#contato"
+        );
+      });
+      return;
+    }
+
+    // Identificar a seção atual
     const headerHeight = header
       ? header.offsetHeight
       : 0;
@@ -33,7 +52,8 @@ document.addEventListener("DOMContentLoaded", () => {
     let currentSection = null;
 
     sections.forEach(section => {
-      const sectionTop = section.getBoundingClientRect().top;
+      const sectionTop =
+        section.getBoundingClientRect().top;
 
       if (sectionTop <= activationPoint) {
         currentSection = section;
@@ -64,7 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   // =====================================
-  // CONFIGURAÇÃO DOS CARROSSEIS
+  // CONFIGURAÇÃO DOS CARROSSÉIS
   // =====================================
 
   function getItemsPerPage() {
@@ -352,4 +372,3 @@ document.addEventListener("DOMContentLoaded", () => {
   console.log("Fontes de impacto social:", impactSources.length);
 
 });
-
