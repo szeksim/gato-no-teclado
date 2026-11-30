@@ -285,6 +285,87 @@ document.addEventListener("DOMContentLoaded", () => {
     "impact"
   );
 
+  
+  // =====================================
+  // CARROSSEL DE RECURSOS
+  // =====================================
+
+  function setupResourcesCarousel() {
+    const container = document.getElementById("resources-cards");
+    const previousButton = document.getElementById("resources-prev");
+    const nextButton = document.getElementById("resources-next");
+    const counter = document.getElementById("resources-counter");
+
+    if (!container || !previousButton || !nextButton || !counter) {
+      console.error("Elementos do carrossel de recursos não encontrados.");
+      return;
+    }
+
+    const cards = Array.from(container.children);
+    let currentPage = 0;
+
+    function getResourceItemsPerPage() {
+      return window.matchMedia("(max-width: 520px)").matches ? 2 : 3;
+    }
+
+    function renderResourcesPage() {
+      const itemsPerPage = getResourceItemsPerPage();
+      const totalPages = Math.ceil(cards.length / itemsPerPage);
+
+      currentPage = Math.min(
+        currentPage,
+        Math.max(0, totalPages - 1)
+      );
+
+      const start = currentPage * itemsPerPage;
+      const end = Math.min(start + itemsPerPage, cards.length);
+
+      cards.forEach((card, index) => {
+        card.style.display =
+          index >= start && index < end ? "flex" : "none";
+      });
+
+      previousButton.disabled = currentPage === 0;
+      nextButton.disabled =
+        totalPages === 0 || currentPage >= totalPages - 1;
+
+      if (cards.length === 0) {
+        counter.textContent = "Nenhum recurso encontrado.";
+      } else {
+        counter.textContent =
+          `Mostrando ${start + 1}–${end} de ${cards.length} recursos`;
+      }
+    }
+
+    previousButton.addEventListener("click", () => {
+      if (currentPage > 0) {
+        currentPage--;
+        renderResourcesPage();
+      }
+    });
+
+    nextButton.addEventListener("click", () => {
+      const totalPages = Math.ceil(
+        cards.length / getResourceItemsPerPage()
+      );
+
+      if (currentPage < totalPages - 1) {
+        currentPage++;
+        renderResourcesPage();
+      }
+    });
+
+    const mobileQuery = window.matchMedia("(max-width: 520px)");
+
+    mobileQuery.addEventListener("change", () => {
+      currentPage = 0;
+      renderResourcesPage();
+    });
+
+    renderResourcesPage();
+  }
+
+  setupResourcesCarousel();
 
   // =====================================
   // FILTROS GLOBAIS
