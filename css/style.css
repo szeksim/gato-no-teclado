@@ -98,31 +98,22 @@ button:focus-visible {
 .hero {
   max-width: var(--container);
   margin: 60px auto 80px;
-  padding: 70px 40px;
-  text-align: center;
-  background: var(--cream);
+  padding: 0;
+  background: transparent;
   border-radius: 24px;
+  overflow: hidden;
 }
 
-.eyebrow {
-  color: var(--brown);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
+.hero-banner {
+  display: block;
+  width: 100%;
 }
 
-.hero h1 {
-  font-size: clamp(2rem, 5vw, 3.5rem);
-  line-height: 1.15;
-  margin-bottom: 20px;
-}
-
-.hero > p:last-child {
-  max-width: 600px;
-  margin: auto;
-  color: var(--brown);
-  font-size: 1.05rem;
+.hero-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
 }
 
 /* BUTTONS */
@@ -261,10 +252,14 @@ footer {
     justify-content: center;
   }
 
-  .hero {
-    margin: 30px 16px 60px;
-    padding: 50px 24px;
-  }
+   .hero {
+     margin: 30px 16px 60px;
+     padding: 0;
+   }
+
+.hero-banner img {
+  border-radius: 20px;
+}
 
   .jobs-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
