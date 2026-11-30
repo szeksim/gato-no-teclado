@@ -66,7 +66,7 @@
           estão organizadas em duas categorias: <strong>Geral</strong> e
           <strong>Impacto Social</strong>.
         </p>
-      
+
         <p>
           Use os filtros para identificar quais plataformas oferecem opções
           de localização para <strong>Brasil</strong> e
@@ -74,13 +74,13 @@
           na plataforma, mas não garantem que todas as vagas aceitem candidatos
           dessas regiões.
         </p>
-      
+
         <div class="category-descriptions">
           <p>
             <strong>Geral:</strong> plataformas de emprego, recrutamento e
             trabalho freelancer de diferentes setores.
           </p>
-      
+
           <p>
             <strong>Impacto Social:</strong> organizações e plataformas com
             oportunidades relacionadas a causas sociais, direitos humanos,
@@ -163,28 +163,38 @@
       </div>
 
     </section>
-    
+
     <!-- RECURSOS -->
     <section id="recursos">
       <h2>Recursos para Job Seekers</h2>
-    
+
       <p>
         Ferramentas e materiais para ajudar você a organizar sua busca,
         preparar-se para entrevistas e desenvolver sua carreira.
       </p>
-    
+
       <div class="carousel-wrapper">
-    
+
+        <!-- SETA ANTERIOR -->
+        <button
+          type="button"
+          class="carousel-button"
+          id="resources-prev"
+          aria-label="Recursos anteriores"
+          disabled
+        >‹</button>
+
+        <!-- CARDS -->
         <div class="jobs-grid" id="resources-cards">
-    
+
           <article class="job-card">
             <h4>Lovable</h4>
-    
+
             <p>
               Crie seu próprio portfólio profissional usando inteligência
               artificial, mesmo sem saber programar.
             </p>
-    
+
             <a
               class="job-link"
               href="https://lovable.dev/"
@@ -194,15 +204,15 @@
               Criar meu portfólio →
             </a>
           </article>
-    
+
           <article class="job-card">
             <h4>Eztrackr</h4>
-    
+
             <p>
               Organize e acompanhe suas candidaturas, entrevistas e contatos
               em um só lugar.
             </p>
-    
+
             <a
               class="job-link"
               href="https://eztrackr.app/"
@@ -212,15 +222,15 @@
               Acessar ferramenta →
             </a>
           </article>
-    
+
           <article class="job-card">
             <h4>Free Mock Interview</h4>
-    
+
             <p>
               Pratique entrevistas de emprego com simulações por voz e receba
               feedback para melhorar suas respostas e ganhar confiança.
             </p>
-    
+
             <a
               class="job-link"
               href="https://freemockinterview.com/"
@@ -230,15 +240,15 @@
               Praticar entrevista →
             </a>
           </article>
-    
+
           <article class="job-card">
             <h4>AI Prompts for Smarter Job Hunting</h4>
-    
+
             <p>
               Artigo com exemplos de prompts de inteligência artificial para
               tornar sua busca mais estratégica.
             </p>
-    
+
             <a
               class="job-link"
               href="https://medium.com/@vpulec/ai-prompts-for-smarter-job-hunting-2139def5daea"
@@ -248,36 +258,24 @@
               Ler artigo →
             </a>
           </article>
-    
+
         </div>
 
-    <div class="carousel-controls">
-      <button
-        type="button"
-        class="carousel-button"
-        id="resources-prev"
-        aria-label="Recursos anteriores"
-        disabled
-      >
-        ←
-      </button>
+        <!-- SETA PRÓXIMA -->
+        <button
+          type="button"
+          class="carousel-button"
+          id="resources-next"
+          aria-label="Próximos recursos"
+        >›</button>
 
-      <span id="resources-counter" class="carousel-counter">
-        Mostrando 1–3 de 4 recursos
-      </span>
+        <!-- CONTADOR -->
+        <span id="resources-counter" class="carousel-counter">
+          Mostrando 1–3 de 4 recursos
+        </span>
 
-      <button
-        type="button"
-        class="carousel-button"
-        id="resources-next"
-        aria-label="Próximos recursos"
-      >
-        →
-      </button>
-    </div>
-
-  </div>
-</section>
+      </div>
+    </section>
 
     <!-- JOGUINHO -->
     <section id="joguinho">
