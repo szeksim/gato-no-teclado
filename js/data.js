@@ -4,22 +4,20 @@ const jobSources = [
   // GERAL — ORDEM ALFABÉTICA
   // =====================================
 
-  
   {
     name: "99Freelas",
     category: "general",
     url: "https://www.99freelas.com.br/como-funciona?for=freelancer",
-    description: "Marketplace brasileiro de trabalho freelancer que conecta profissionais a clientes que publicam projetos em diferentes áreas.",
+    description: "Marketplace brasileiro de trabalho freelancer.",
     filterBR: false,
     filterLATAM: false,
     observation: "Cadastro gratuito com planos opcionais."
   },
-
   {
     name: "Built In",
     category: "general",
     url: "https://builtin.com/jobs",
-    description: "Plataforma de busca de empregos com foco em empresas de tecnologia, startups e oportunidades em diferentes áreas.",
+    description: "Plataforma de busca de empregos.",
     filterBR: true,
     filterLATAM: false
   },
@@ -27,7 +25,7 @@ const jobSources = [
     name: "GeekHunter",
     category: "general",
     url: "https://www.geekhunter.com/pt/vagas",
-    description: "Plataforma brasileira de recrutamento que conecta profissionais a empresas, com foco em oportunidades de tecnologia.",
+    description: "Plataforma brasileira de recrutamento.",
     filterBR: false,
     filterLATAM: false,
     observation: "Sem filtros de países. Vagas direcionadas ao Brasil."
@@ -36,7 +34,7 @@ const jobSources = [
     name: "Glassdoor",
     category: "general",
     url: "https://www.glassdoor.com.br/Job/index.htm",
-    description: "Plataforma de empregos que também reúne avaliações de empresas, informações salariais e opiniões de profissionais.",
+    description: "Plataforma de empregos e outros recursos.",
     filterBR: true,
     filterLATAM: false
   },
@@ -44,43 +42,49 @@ const jobSources = [
     name: "Gupy",
     category: "general",
     url: "https://portal.gupy.io/job-search/sortBy=publishedDate",
-    description: "Plataforma brasileira de recrutamento que reúne oportunidades de emprego de diversas empresas.",
+    description: "Plataforma brasileira de recrutamento.",
     filterBR: true,
     filterLATAM: false
+  },
+  {
+    name: "Himalayas",
+    category: "general",
+    url: "https://himalayas.app/jobs",
+    description: "Job board internacional.",
+    filterBR: true,
+    filterLATAM: true
+  },
+  {
+    name: "Hiring Tempo",
+    category: "general",
+    url: "https://www.hiringtempo.com/jobs",
+    description: "Plataforma de busca de empregos.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "HiringCafe",
     category: "general",
     url: "https://hiringcafe.com/",
-    description: "Mecanismo de busca de empregos que reúne oportunidades publicadas em páginas de carreira das empresas.",
+    description: "Mecanismo de busca de empregos.",
     filterBR: true,
     filterLATAM: false,
     observation: "Sem filtro para LATAM. Com filtro para South America."
   },
   {
-    name: "HiringTempo",
-    category: "general",
-    url: "https://www.hiringtempo.com/jobs",
-    description: "Plataforma de busca de empregos com oportunidades remotas e filtros para explorar vagas internacionais.",
-    filterBR: true,
-    filterLATAM: true
-  },
-  
-  {
     name: "Job Direto",
     category: "general",
     url: "https://jobdireto.com.br/",
-    description: "Plataforma brasileira de curadoria de vagas remotas internacionais em dólar, com oportunidades selecionadas para quem mora no Brasil.",
+    description: "Plataforma brasileira de curadoria de vagas remotas internacionais.",
     filterBR: false,
     filterLATAM: false,
     observation: "Cadastro gratuito com planos opcionais."
   },
-
   {
-    name: "Himalayas",
+    name: "Jobgether",
     category: "general",
-    url: "https://himalayas.app/jobs",
-    description: "Job board internacional especializado em vagas remotas, com oportunidades em tecnologia, operações, atendimento, marketing e outras áreas.",
+    url: "https://jobgether.com/remote-jobs",
+    description: "Plataforma de busca e matching de vagas remotas e flexíveis.",
     filterBR: true,
     filterLATAM: true
   },
@@ -88,15 +92,7 @@ const jobSources = [
     name: "jobnagringa",
     category: "general",
     url: "https://app.jobnagringa.com.br/search",
-    description: "Plataforma brasileira que reúne vagas remotas de empresas internacionais abertas a pessoas que moram no Brasil.",
-    filterBR: true,
-    filterLATAM: true
-  },
-  {
-    name: "Jobgether",
-    category: "general",
-    url: "https://jobgether.com/remote-jobs",
-    description: "Plataforma de busca e matching de vagas remotas e flexíveis, com recomendações e ferramentas de carreira baseadas em inteligência artificial.",
+    description: "Plataforma brasileira que reúne vagas remotas de empresas internacionais.",
     filterBR: true,
     filterLATAM: true
   },
@@ -104,40 +100,7 @@ const jobSources = [
     name: "RemJobs",
     category: "general",
     url: "https://www.remjobs.works/?workplace=remote&continent=south-america",
-    description: "Job board com oportunidades remotas de startups e empresas de diferentes países e áreas profissionais.",
-    filterBR: true,
-    filterLATAM: true
-  },
-  {
-    name: "Remote.co",
-    category: "general",
-    url: "https://remote.co/",
-    description: "Portal especializado em trabalho remoto, com vagas de diferentes áreas, conteúdos e orientações sobre carreira e trabalho à distância.",
-    filterBR: true,
-    filterLATAM: false
-  },
-  {
-    name: "Remote OK",
-    category: "general",
-    url: "https://remoteok.com/",
-    description: "Job board internacional de trabalho remoto, com oportunidades em desenvolvimento, design, vendas, atendimento e outras áreas.",
-    filterBR: true,
-    filterLATAM: true
-  },
-  
-  {
-    name: "Remote Talent LATAM",
-    category: "general",
-    url: "https://apply.workable.com/remote-talent-latam/",
-    description: "Empresa de recrutamento que conecta profissionais da América Latina a oportunidades remotas em empresas internacionais.",
-    filterBR: true,
-    filterLATAM: true
-  },
-  {
-    name: "Remotely Scaled",
-    category: "general",
-    url: "https://remotelyscaled.com/jobs/",
-    description: "Agregador de vagas remotas que coleta diariamente oportunidades diretamente das páginas de carreira de empresas.",
+    description: "Job board com oportunidades remotas.",
     filterBR: true,
     filterLATAM: true
   },
@@ -145,42 +108,73 @@ const jobSources = [
     name: "Remotar",
     category: "general",
     url: "https://remotar.com.br/",
-    description: "Plataforma brasileira de curadoria de vagas 100% remotas, com oportunidades em diferentes áreas profissionais.",
+    description: "Plataforma brasileira de curadoria de vagas 100% remotas.",
     filterBR: true,
     filterLATAM: false
+  },
+  {
+    name: "Remote OK",
+    category: "general",
+    url: "https://remoteok.com/",
+    description: "Job board internacional de trabalho remoto.",
+    filterBR: true,
+    filterLATAM: true
+  },
+  {
+    name: "Remote Talent LATAM",
+    category: "general",
+    url: "https://apply.workable.com/remote-talent-latam/",
+    description: "Empresa de recrutamento.",
+    filterBR: true,
+    filterLATAM: true
+  },
+  {
+    name: "Remote.co",
+    category: "general",
+    url: "https://remote.co/",
+    description: "Portal especializado em trabalho remoto.",
+    filterBR: true,
+    filterLATAM: false
+  },
+  {
+    name: "Remotely Scaled",
+    category: "general",
+    url: "https://remotelyscaled.com/jobs/",
+    description: "Agregador de vagas remotas.",
+    filterBR: true,
+    filterLATAM: true
   },
   {
     name: "Remotive",
     category: "general",
     url: "https://remotive.com/",
-    description: "Job board internacional especializado em trabalho remoto, com filtros por localização, categoria, idioma e modalidade de contratação.",
+    description: "Job board internacional especializado em trabalho remoto.",
     filterBR: true,
     filterLATAM: true,
     observation: "Paywall para acessar todos os resultados."
   },
   {
+    name: "SmartRecruiters",
+    category: "general",
+    url: "https://jobs.smartrecruiters.com/?keyword=brazil&locationType=REMOTE",
+    description: "Plataforma de recrutamento.",
+    filterBR: true,
+    filterLATAM: true
+  },
+  {
     name: "Sólides Vagas",
     category: "general",
     url: "https://vagas.solides.com.br/vagas/todas/remoto",
-    description: "Portal brasileiro de vagas de emprego que reúne oportunidades publicadas por empresas que utilizam a plataforma de recrutamento Sólides.",
+    description: "Portal brasileiro de vagas de emprego.",
     filterBR: false,
     filterLATAM: false,
     observation: "Sem filtros de países. Vagas direcionadas ao Brasil."
   },
   {
-    name: "SmartRecruiters",
-    category: "general",
-    url: "https://jobs.smartrecruiters.com/?keyword=brazil&locationType=REMOTE",
-    description: "Plataforma de recrutamento utilizada por empresas para divulgar vagas e receber candidaturas, com busca por localização e modalidade.",
-    filterBR: true,
-    filterLATAM: true
-  },
-
-  {
     name: "Startup Jobs",
     category: "general",
     url: "https://startup.jobs/",
-    description: "Job board internacional especializado em vagas de startups, com oportunidades em tecnologia, negócios, marketing e outras áreas.",
+    description: "Job board internacional especializado em vagas de startups.",
     filterBR: true,
     filterLATAM: false
   },
@@ -188,7 +182,7 @@ const jobSources = [
     name: "Tidal",
     category: "general",
     url: "https://www.careers-page.com/hiretidal#openings",
-    description: "Empresa de recrutamento que conecta profissionais da América Latina e outras regiões a empresas internacionais com equipes remotas.",
+    description: "Empresa de recrutamento.",
     filterBR: false,
     filterLATAM: true
   },
@@ -196,7 +190,7 @@ const jobSources = [
     name: "UpVagas",
     category: "general",
     url: "https://upvagas.com.br/en/worldwide-remote",
-    description: "Portal de empregos que reúne oportunidades nacionais e internacionais, incluindo vagas remotas com elegibilidade para Brasil, LATAM e outros países.",
+    description: "Portal de empregos que reúne oportunidades nacionais e internacionais.",
     filterBR: true,
     filterLATAM: true
   },
@@ -204,7 +198,7 @@ const jobSources = [
     name: "Upwork",
     category: "general",
     url: "https://www.upwork.com/nx/s/find-work/",
-    description: "Marketplace de trabalho freelancer que conecta profissionais independentes a clientes e projetos de diferentes países e áreas.",
+    description: "Marketplace de trabalho freelancer.",
     filterBR: true,
     filterLATAM: false,
     observation: "Marketplace para freelancers."
@@ -213,7 +207,7 @@ const jobSources = [
     name: "We Work Remotely",
     category: "general",
     url: "https://weworkremotely.com/",
-    description: "Job board internacional especializado em trabalho remoto, com oportunidades em diversas áreas e indicação das regiões aceitas em cada vaga.",
+    description: "Job board internacional especializado em trabalho remoto.",
     filterBR: true,
     filterLATAM: true
   },
@@ -221,7 +215,7 @@ const jobSources = [
     name: "Wellfound",
     category: "general",
     url: "https://wellfound.com/jobs",
-    description: "Plataforma de recrutamento voltada a startups, com oportunidades em tecnologia, produto, operações, marketing e outras áreas.",
+    description: "Plataforma de recrutamento voltada a startups.",
     filterBR: true,
     filterLATAM: false
   },
@@ -229,11 +223,12 @@ const jobSources = [
     name: "Working Nomads",
     category: "general",
     url: "https://www.workingnomads.com/jobs",
-    description: "Job board internacional especializado em trabalho remoto, com oportunidades em desenvolvimento, marketing, design, atendimento, gestão e outras áreas.",
+    description: "Job board internacional especializado em trabalho remoto.",
     filterBR: true,
     filterLATAM: true,
     observation: "Algumas vagas têm restrições geográficas. Confira os países aceitos em cada anúncio."
   },
+
 
   // =====================================
   // IMPACTO SOCIAL — ORDEM ALFABÉTICA
