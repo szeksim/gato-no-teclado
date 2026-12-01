@@ -271,7 +271,8 @@ const jobSources = [
     url: "https://www.emprendimientosocial.org/pt/carreiras",
     description: "Iniciativa voltada ao empreendedorismo social e à transformação de desafios sociais em soluções.",
     filterBR: false,
-    filterLATAM: false
+    filterLATAM: false,
+    observation: "Entidade específica."
   },
   {
     name: "Impactpool",
@@ -307,7 +308,16 @@ const jobSources = [
     description: "Organização humanitária e de desenvolvimento que trabalha pelos direitos das crianças e pela igualdade para meninas, com oportunidades em diferentes países e áreas profissionais.",
     filterBR: true,
     filterLATAM: true,
-    observation: "Possui a categoria Region of the Americas."
+    observation: "Entidade específica. Possui a categoria Region of the Americas."
+  },
+  {
+    name: "The Nature Conservancy",
+    category: "impact",
+    url: "https://www.tnc.org.br/conecte-se/trabalhe-conosco/",
+    description: "Organização da sociedade civil que trabalha em escala global para a conservação do meio ambiente.",
+    filterBR: true,
+    filterLATAM: false,
+    observation: "Entidade específica. Permite filtrar por país, incluindo o Brasil. A modalidade de trabalho remoto deve ser confirmada em cada anúncio."
   },
   {
     name: "UNICEF",
@@ -316,7 +326,7 @@ const jobSources = [
     description: "Agência das Nações Unidas dedicada à proteção dos direitos das crianças, com oportunidades em programas sociais, educação, saúde, comunicação, operações e outras áreas.",
     filterBR: true,
     filterLATAM: false,
-    observation: "Permite filtrar por país, incluindo Brasil. Trabalho remoto deve ser confirmado em cada anúncio."
+    observation: "Entidade específica. Permite filtrar por país, incluindo o Brasil. A modalidade de trabalho remoto deve ser confirmada em cada anúncio."
   },
   {
     name: "World Wildlife Fund (WWF)",
@@ -325,6 +335,6 @@ const jobSources = [
     description: "Organização internacional de conservação ambiental que atua na proteção da biodiversidade, dos ecossistemas e no enfrentamento das mudanças climáticas.",
     filterBR: false,
     filterLATAM: false,
-    observation: "Página específica do WWF-US. Não apresenta filtro geográfico nessa página."
+    observation: "Entidade específica. Página específica do WWF-US. Não apresenta filtro geográfico nessa página."
   }
 ];
